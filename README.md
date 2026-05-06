@@ -127,4 +127,4 @@ curl -X DELETE http://localhost:3000/deployments/<deployment_id>
 
 ## 6. AI assistance used
 
-AI was used as an implementation assistant for scaffolding, iteration, and verification support. The final code, project structure, test coverage, and README content were reviewed and shaped to match the assignment requirements, with deliberate trade-offs kept visible in this document.
+AI was used as an implementation assistant for scaffolding, development, iteration, and verification support. The final code, project structure, test coverage, and README content were reviewed and shaped to match the assignment requirements, with deliberate trade-offs kept visible in this document.
